@@ -22,8 +22,7 @@ Rama University
 MERN Stack Developer
 DSA Learner
 
-Currently building Homico
-and improving problem-solving skills.
+Improving problem-solving skills.
 ```
 
 ---
